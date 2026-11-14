@@ -20,6 +20,16 @@ export function PublicFooter({
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
             Connect gplaydl to Google Play with accounts that stay private to you.
           </p>
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
+            No Google account?{" "}
+            <a
+              href="https://androidpot.net/apk-downloader"
+              className="text-foreground hover:underline"
+            >
+              Download APKs with AndroidPot
+            </a>
+            .
+          </p>
         </div>
 
         <nav aria-label="Use gplaydl">

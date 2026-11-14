@@ -13,6 +13,10 @@ Google accounts are added through
 [gplaydl Authenticator](https://dispenser.gplaydl.com)
 ([source](https://github.com/rehmatworks/gplaydl-authenticator)).
 
+No Google account to spare? [AndroidPot](https://androidpot.net) downloads APKs
+without one, through its [APK downloader](https://androidpot.net/apk-downloader)
+or the [AndroidPot app](https://androidpot.net/apps/androidpot-apk).
+
 > **Important:** This project uses unofficial Google Play access. Google may
 > flag, lock, or restrict accounts used with it. Please use a separate account
 > and continue at your own risk.

@@ -10,6 +10,8 @@ import { useEffect, useState } from "react"
 import { QRCodeSVG } from "qrcode.react"
 
 const fallbackDownload = "/downloads/gplaydl-authenticator-latest.apk"
+const androidPotIcon =
+  "https://dl.androidpot.net/apps/net.androidpot.app/icon-44e415eaee-192.png"
 
 const steps = [
   {
@@ -157,6 +159,42 @@ export default function Landing() {
             </a>
             .
           </p>
+        </section>
+
+        <section id="no-account" className="mt-16 scroll-mt-20 border-t border-border/60 pt-10">
+          <div className="flex items-start gap-4">
+            <a href="https://androidpot.net/apk-downloader" className="shrink-0">
+              <img
+                src={androidPotIcon}
+                alt="AndroidPot"
+                width={48}
+                height={48}
+                loading="lazy"
+                className="size-12 rounded-xl"
+              />
+            </a>
+            <div>
+              <h2 className="text-lg font-semibold">No Google account to spare?</h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                AndroidPot downloads APKs without one. Paste a Google Play link or package
+                name into the{" "}
+                <a
+                  className="text-primary hover:underline"
+                  href="https://androidpot.net/apk-downloader"
+                >
+                  AndroidPot APK downloader
+                </a>
+                , or find and install apps on your phone with the{" "}
+                <a
+                  className="text-primary hover:underline"
+                  href="https://androidpot.net/apps/androidpot-apk"
+                >
+                  AndroidPot app
+                </a>
+                .
+              </p>
+            </div>
+          </div>
         </section>
 
         <section id="selfhost" className="mt-16 scroll-mt-20 border-t border-border/60 pt-10">
